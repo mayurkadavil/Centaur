@@ -1,0 +1,19 @@
+# macOS & Python caches
+.DS_Store
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.venv/
+
+# Secrets & env
+.env
+secrets.json
+
+# Runtime outputs & datasets
+data/
+results/
+*.db
+*.sqlite
+*.sqlite3
+*.zip

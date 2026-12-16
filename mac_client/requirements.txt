@@ -1,0 +1,7 @@
+# Lightweight local Mac client dependencies only.
+# Heavy ML dependencies (PyTorch CUDA 12.4, Transformers, PEFT) are installed on RunPod.
+optuna>=3.6.0
+requests>=2.31.0
+datasets>=2.18.0
+pytest>=8.0.0
+mypy>=1.10.0

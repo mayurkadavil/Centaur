@@ -1,0 +1,17 @@
+# Secrets
+secrets.json
+.env
+
+# Runtime outputs & SQLite ledgers
+results/
+data/
+*.db
+*.sqlite
+*.sqlite3
+
+# Python caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.venv/
