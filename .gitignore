@@ -8,12 +8,25 @@ __pycache__/
 
 # Secrets & env
 .env
+.env.*
 secrets.json
+*.pem
+*.key
 
-# Runtime outputs & datasets
+# Runtime outputs, datasets & large model weights
 data/
 results/
+hf_cache/
+tokenized_cache/
+adapters/
+merged_model/
+export/
 *.db
 *.sqlite
 *.sqlite3
 *.zip
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.gguf
